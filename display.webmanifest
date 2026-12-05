@@ -1,0 +1,22 @@
+{
+  "name": "Freemen's Scoreboard Display",
+  "short_name": "Scoreboard Display",
+  "start_url": "./display.html",
+  "scope": "./",
+  "id": "./display.html",
+  "display": "standalone",
+  "background_color": "#10151c",
+  "theme_color": "#b51d2e",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
