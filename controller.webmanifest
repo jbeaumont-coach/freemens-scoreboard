@@ -1,0 +1,22 @@
+{
+  "name": "Freemen's Match Controller",
+  "short_name": "Match Controller",
+  "start_url": "./controller.html",
+  "scope": "./",
+  "id": "./controller.html",
+  "display": "standalone",
+  "background_color": "#10151c",
+  "theme_color": "#b51d2e",
+  "icons": [
+    {
+      "src": "controller-icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "controller-icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
